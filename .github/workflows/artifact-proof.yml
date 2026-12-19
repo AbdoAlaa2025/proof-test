@@ -1,0 +1,16 @@
+name: artifact-proof
+on:
+  workflow_dispatch:
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: build apk artifact (smoke)
+        run: |
+          set -euo pipefail
+          curl -sSL -o /tmp/app.apk https://github.com/AbdoAlaa2025/arabyti-releases/releases/download/v0.3.47/Arabyti-0.3.47.apk
+          sha256sum /tmp/app.apk
+      - uses: actions/upload-artifact@v4
+        with:
+          name: apk
+          path: /tmp/app.apk
