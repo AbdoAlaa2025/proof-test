@@ -1,0 +1,4 @@
+> Task :app:testReleaseUnitTest
+com.aladdinadv.pharmacy.MoneyTest > roundsCorrectly FAILED
+1 test completed, 1 failed
+BUILD FAILED in 1m 12s
