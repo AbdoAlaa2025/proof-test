@@ -1,0 +1,4 @@
+> Task :app:testReleaseUnitTest
+tests rc=1
+1 test completed, 0 failed
+BUILD SUCCESSFUL in 1m 2s
