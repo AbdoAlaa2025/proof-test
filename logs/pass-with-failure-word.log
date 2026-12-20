@@ -1,0 +1,5 @@
+> Task :app:testReleaseUnitTest
+PASS | refuses instead of trimming: True | loud failure: True | honest restore: True
+PASS | restore keeps old value: True | failures counted: 0
+1 test completed, 0 failed
+BUILD SUCCESSFUL in 1m 2s
